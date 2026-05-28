@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toklab"
+version = "0.1.0"
+description = "Tokenizer rate-distortion-complexity experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Zihan Wang", email = "wangzh12023@shanghaitech.edu.cn"}]
+keywords = ["tokenization", "language-modeling", "information-theory"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
